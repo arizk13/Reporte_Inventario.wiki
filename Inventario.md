@@ -43,11 +43,29 @@ También se le denomina hacer el inventario a la acción de comprobar que los n�
 > * Durante la explotación del sistema de software pueden surgir cambios, bien para corregir errores o bien para introducir mejoras. Todo ello se recoge en los Documentos de Cambios.   
 > * El mantenimiento es debido a que el programa puede tener errores, puede no ser del completo agrado del cliente o puede necesitar, eventualmente acoplarse a los cambios en su entorno. Esto no quiere decir que se rehace el programa, sino que sobre la base del ya existente se realizan algunos cambios.
 ## Recursos materiales y humanos
-|No |Cargo        |Perfil    |Participación|
-|---|:------------|:--------:|------------:|
-|1  |ProgetManager|Manejo y solucion de conflictos|100% durante el proyecto|
-
+> |No |Cargo        |Perfil    |Participación|
+> |---|:------------|:--------:|------------:|
+> |1  |ProgetManager|Manejo y solucion de conflictos|100% durante el proyecto|
+> |2  |Programador  |Análisis, escritura de código, capacitaciones (si son requeridas)| 100% durante el proyecto|
+> |3  |Analista|Analizar e interpretar los datos de la empresa, Experiencia en la evaluacion de riesgos|100% durante el proyecto|
+> |4  |Diseñador|Manejo de Photoshop, illustrator, in desing|80% durante el proyecto|
+> |5  |Tester|Capacidad de abstracción y modelado, creatividad, pensamiento crítico y pragmatismo, conocimiento de negocio, planificar, diseñar, ejecutar y administrar las pruebas.|100% durante el proyecto|
+>
+> |Nombre|Cargo|
+> |----------------|----------:|
+> |Kenia Arizbeth Morgan Cruz|   |
+> |Angel Ivan Regules Bautista|  |
+> |Felipe de Jesus Flores Ramirez| |
+>***
+##### **Recursos Materiales**
+> * Portátil
+> * Información de Proveedores 
+> * Información de Bases de Datos
+> * Internet
 ## Alcances o Metas
+> * Tener una información más optimizada
+> * Producir un ahorro de tiempo en el momento de tener la recepción de producto
+> * Evitar el traspapelado de la documentación 
 ## Cronograma
 ## Citas y Referencias Bibliográficas
 
