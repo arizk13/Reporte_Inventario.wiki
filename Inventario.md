@@ -58,9 +58,9 @@ También se le denomina hacer el *inventario a la acción de comprobar que los n
 >
 > |Nombre|Cargo|
 > |----------------|----------:|
-> |Kenia Arizbeth Morgan Cruz|   |
-> |Angel Ivan Regules Bautista|  |
-> |Felipe de Jesus Flores Ramirez| |
+> |Kenia Arizbeth Morgan Cruz| Programador  |
+> |Angel Ivan Regules Bautista| Programador |
+> |Felipe de Jesus Flores Ramirez|Adm.BD |
 >***
 ##### **Recursos Materiales**
 > * Portátil
