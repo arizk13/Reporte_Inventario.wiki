@@ -60,7 +60,7 @@ También se le denomina hacer el *inventario a la acción de comprobar que los n
 > |----------------|----------:|
 > |Kenia Arizbeth Morgan Cruz| Programador  |
 > |Angel Ivan Regules Bautista| Programador |
-> |Felipe de Jesus Flores Ramirez|Adm.BD |
+> |Felipe de Jesus Flores Ramirez| Administrador de BD |
 >***
 ##### **Recursos Materiales**
 > * Portátil
