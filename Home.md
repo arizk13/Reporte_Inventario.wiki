@@ -1,1 +1,1 @@
-Welcome to the Reporte_Inventario wiki!
+Este archivo es documentación referente a la materia **Taller de Investigación II**  
