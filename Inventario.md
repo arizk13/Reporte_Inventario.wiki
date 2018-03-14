@@ -16,20 +16,25 @@
 > * Citas y Referencias Bibliográficas
 ## Introducción
 > La base de la información fue otorgada por la empresa *Súper Promociones de Acayucan de S.A. de C.V.*, la cual ha logrado un crecimiento contando con varias sucursales en el sur de Veracruz.
-El realizar un inventario web no sólo es para dar cuentas del producto; también da cuenta de los desvíos o perdidas, es por lo que se implementar el diseño web adaptable a cualquier pantalla (móviles), así sustituirá el uso necesario de un portátil en lugares angostos y así los encargados correspondientes tengan una manera más fácil y dinámico de realizar los procesos que se requieran. 
+El realizar un inventario web no sólo es para dar cuentas del producto; también da cuenta de los desvíos o perdidas, es por lo que se implementar el diseño web adaptable a cualquier pantalla, sustituyendo el uso necesario de un portátil en lugares angostos y así los encargados correspondientes tengan una manera más fácil y dinámica de realizar los procesos que se requieran. 
 Este trabajo consiste en una investigación de campo, donde se realizarán entrevistas al personal que realizan los inventarios, realizando comparaciones de la manera que se llevan a cabo los inventarios con el inventario a crear (web).
 ## Identificación y delimitación del problema
-> Los problemas más concurrentes existentes es el manejo del portátil y el lector de códigos en lugares demasiados estrechos
+> Los problemas más concurrentes existentes al momento de realizar un inventario en un lugar estrecho es el manejo del portátil y el lector de códigos, ya que se tiene que realizar el conteo de todo el producto existente dentro de las sucursales y bodega; el manejo del portátil sobre el antebrazo es cansado y corre el riesgo de que el portátil se pueda caer.
+> Es por eso que se implementara un inventario web para que sea adaptable a pantallas mas pequeñas.
 ## Justificación del estudio
-> Se enfocará en eliminar el uso de un portátil para llevar el control de los productos al momento de realizar el inventario, entonces para eso se pretende involucrar la tecnología para un mejor control de la información.
+> Se enfocará en eliminar el uso de un portátil para llevar el control de los productos al momento de realizar el inventario, entonces para eso se pretende involucrar la tecnología para un mejor control de la información; contando que el personal esta apto para estas actualizaciones.
 ## Objetivos
 ##### Objetivo especifico 
+>-   Facilitar el registro de los productos
+>-   Ahorro de tiempo 
+>-   Crear una aplicación web para el manejo del inventario en la empresa
+>- 
 ##### Objetivo general
 >Desarrollar una aplicación web para el personal correspondiente, en apoyo al monitoreo y control de los productos. 
 ## Antecedentes
 ##### ¿Qué es un inventario?
-> El concepto de inventario en una empresa se basa en todos los productos y materias primas que posee la empresa y que son potenciales para la futura venta y que proporcione beneficios a la organización. El inventario está formado por todo el stock de la empresa que no se ha vendido, las materias primas que se poseen que les permiten crear nuevos productos y todos aquellos productos que se encuentran en el proceso de producción de la empresa y próximamente ya estarán disponibles para su venta.
-También se le denomina hacer el inventario a la acción de comprobar que los números que se encuentran a los libros de contabilidad coinciden de forma exacta con la realidad de la empresa. Este examen se realiza a través del registro documental de todos los bienes de la empresa adquiridos con el objetivo de realizar una futura venta hechos de forma concreta y precisa. Poseer un control organizado sobre los diferentes tipos de productos que posee la empresa y las materias primas que le permiten seguir fabricando es imprescindible para poder gestionar de forma correcta una organización.
+> El concepto de inventario en una empresa *se basa en todos los productos y materias primas que posee la empresa* y que son potenciales para la futura venta y que proporcione beneficios a la organización. **El inventario está formado por todo el stock de la empresa que no se ha vendido**, las materias primas que se poseen que les permiten crear nuevos productos y todos aquellos productos que se encuentran en el proceso de producción de la empresa y próximamente ya estarán disponibles para su venta.
+También se le denomina hacer el *inventario a la acción de comprobar que los números que se encuentran a los libros de contabilidad coinciden de forma exacta con la realidad de la empresa.* Este examen se realiza a través del registro documental de todos los bienes de la empresa adquiridos con el objetivo de realizar una futura venta hechos de forma concreta y precisa. Poseer un control organizado sobre los diferentes tipos de productos que posee la empresa y las materias primas que le permiten seguir fabricando es imprescindible para poder gestionar de forma correcta una organización.
 ## Metodología
 ##### Modelo en Cascada
 > La metodología usada en el desarrollo del proyecto fue la del Modelo en Cascada o también conocida como modelo clásico, modelo tradicional o modelo lineal secuencial. 
@@ -59,14 +64,13 @@ También se le denomina hacer el inventario a la acción de comprobar que los n�
 >***
 ##### **Recursos Materiales**
 > * Portátil
-> * Información de Proveedores 
+> * Información de los Productos  
 > * Información de Bases de Datos
 > * Internet
+> * Lector de código de barras
 ## Alcances o Metas
 > * Tener una información más optimizada
-> * Producir un ahorro de tiempo en el momento de tener la recepción de producto
-> * Evitar el traspapelado de la documentación 
+> * Producir un ahorro de tiempo en el momento de realizar el inventario
+> * Evitar riesgos
 ## Cronograma
-
 ## Citas y Referencias Bibliográficas
-
