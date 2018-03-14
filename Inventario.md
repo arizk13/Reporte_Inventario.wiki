@@ -67,5 +67,6 @@ También se le denomina hacer el inventario a la acción de comprobar que los n�
 > * Producir un ahorro de tiempo en el momento de tener la recepción de producto
 > * Evitar el traspapelado de la documentación 
 ## Cronograma
+
 ## Citas y Referencias Bibliográficas
 
