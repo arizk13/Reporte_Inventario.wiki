@@ -73,4 +73,21 @@ También se le denomina hacer el *inventario a la acción de comprobar que los n
 > * Producir un ahorro de tiempo en el momento de realizar el inventario
 > * Evitar riesgos
 ## Cronograma
+
+```mermaid
+gantt
+
+section documentacion
+Trabajo completado      :done, des1, 2018-03-08,2018-03-31
+Objetivos       :active, des2, 2018-03-08, 72h
+antecedentes        :active, des3, 2018-03-11, 72h
+caracterizacion del area        : active, des4, 2018-03-14,24h
+metodologia         :done, des5, 2018-03-15, 72h
+problemas a resolver        :done, des6, 2018-03-18,72h
+alcances y limitaciones     :done, des7, 2018-03-21, 72h
+marco teorico       :done, des8, 2018-03-24, 120h
+proc. act. a realizar       :done, des9, 2018-03-29,24h
+resultados      :done, des10, 2018-03-30, 24h
+
+```
 ## Citas y Referencias Bibliográficas
