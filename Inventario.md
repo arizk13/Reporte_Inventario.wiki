@@ -15,20 +15,23 @@
 > * Cronograma
 > * Citas y Referencias Bibliográficas
 ## Introducción
-> La base de la información fue otorgada por la empresa *Súper Promociones de Acayucan de S.A. de C.V.*, la cual ha logrado un crecimiento contando con varias sucursales en el sur de Veracruz.
-El realizar un inventario web no sólo es para dar cuentas del producto; también da cuenta de los desvíos o perdidas, es por lo que se implementar el diseño web adaptable a cualquier pantalla, sustituyendo el uso necesario de un portátil en lugares angostos y así los encargados correspondientes tengan una manera más fácil y dinámica de realizar los procesos que se requieran. 
+> La base de la información fue otorgada por la empresa *Súper Promociones de Acayucan de S.A. de C.V.*, la cual ha logrado un crecimiento contando con distintas sucursales en el sur de Veracruz.
+El realizar un inventario web no sólo es para dar cuentas del producto; también da cuenta de los desvíos o perdidas, es por lo que se implementa el diseño web adaptable a cualquier pantalla, sustituyendo el uso necesario de un portátil en lugares inaccesibles y así los encargados correspondientes tengan una manera más fácil y dinámica de realizar los procesos que se requieran. 
 Este trabajo consiste en una investigación de campo, donde se realizarán entrevistas al personal que realizan los inventarios, realizando comparaciones de la manera que se llevan a cabo los inventarios con el inventario a crear (web).
 ## Identificación y delimitación del problema
-> Los problemas más concurrentes existentes al momento de realizar un inventario en un lugar estrecho es el manejo del portátil y el lector de códigos, ya que se tiene que realizar el conteo de todo el producto existente dentro de las sucursales y bodega; el manejo del portátil sobre el antebrazo es cansado y corre el riesgo de que el portátil se pueda caer.
-> Es por eso que se implementara un inventario web para que sea adaptable a pantallas mas pequeñas.
+> El inventario consiste en un primer conteo de los productos que se encuentran en la bodega correspondiente para determinar cuantos y cuales son los productos existentes.
+> Posteriormente se realiza un segundo conteo para rectificar que el primer conteo haya sido correcto, si fue asi ambos conteos deben coincidir. Dado que la bodega se encuentra distribuida por areas y pasillos el software cuarda esta distribucion asi si los conteos no coinciden mediante una funcion previamente programada se indica en que area y pasillo se ubica el error, de este modo al final se prosigue a identificar y acudir a los lugares para un tercer y ultimo conteo solo del producto indicado de esta manera se determina si fue un error de ingreso de datos o error de conteo. En el caso dado de que el producto tenga un faltante se prosigue a hacer un ajuste de inventario en el cual se realizan cambios de entrada o salida dependiendo si el producto es faltante o sobrante.
+> El ajuste de entrada o salida no representa un perdida notoria en el inventario, teniendo en cuenta que hay productos que merman, que se dañan o se devuelven y en ocasiones no son registrados en la base de datos (error de personal). Todo este proceso es llevado a cabo mediante un ordenador portatil que lleva conectado consigo un lector de codigo de barras y se realiza entre los pasillos que en ocasiones llegan a ser muy reducidos y de dificil acceso para dos personas con un ordenador entre manos y si a eso se le suma que despues de un tiempo es necesario conectar el cargador y hacer uso de extensiones esto llega a ser muy tedioso, ademas de que es necesario que los equipos tengan instalado el software necesario y si algun equipo llegase a fallar de ultima hora esto ocasionaria que el tiempo en que se lleva a cabo el inventario sea aun mas extenso.
+
 ## Justificación del estudio
-> Se enfocará en eliminar el uso de un portátil para llevar el control de los productos al momento de realizar el inventario, entonces para eso se pretende involucrar la tecnología para un mejor control de la información; contando que el personal esta apto para estas actualizaciones.
+> Se propuso traspasar el software a un sitio web almacenado localmente, el cual mediante usos *responsive* permitira el acceso desde cualquier dispositivo, lo cual incluye tambien Smartphones. De esta menera  se accedera mediante el IP del equipo que almacene el software y mediante un cable OTG que permita la conexion con el lector de codigos. Esto facilitara el acceso entre pasillos permitiendo llevar el celular el dispositivo en una mano y el lector en la otra, de esta manera solo serqa necesario una persona y permitiendo que haya mas personal disponible haciendo uso de sus dispositivos cada quien, esto influiria en gran medida en el tiempo y fluides para hacer el inventario.
 ## Objetivos
 ##### Objetivo especifico 
 >-   Facilitar el registro de los productos
 >-   Ahorro de tiempo 
 >-   Crear una aplicación web para el manejo del inventario en la empresa
->- 
+>-   Hacer posible el acceso desde cualquier dispositivo 
+>-   
 ##### Objetivo general
 >Desarrollar una aplicación web para el personal correspondiente, en apoyo al monitoreo y control de los productos. 
 ## Antecedentes
