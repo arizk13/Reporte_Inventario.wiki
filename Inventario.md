@@ -28,9 +28,9 @@ Este trabajo consiste en una investigación de campo, donde se realizarán entre
 ## Objetivos
 ##### Objetivo especifico 
 >-   Facilitar el registro de los productos
->-   Ahorro de tiempo 
+>-   Disminuir el personal
 >-   Crear una aplicación web para el manejo del inventario en la empresa
->-   Hacer posible el acceso desde cualquier dispositivo 
+>-   Tener un login de acceso  
 >-   
 ##### Objetivo general
 >Desarrollar una aplicación web para el personal correspondiente, en apoyo al monitoreo y control de los productos. 
