@@ -22,16 +22,16 @@ Este trabajo consiste en una investigación de campo, donde se realizarán entre
 > El inventario consiste en un primer conteo de los productos que se encuentran en la bodega correspondiente para determinar cuantos y cuales son los productos existentes.
 > Posteriormente se realiza un segundo conteo para rectificar que el primer conteo haya sido correcto, si fue asi ambos conteos deben coincidir. Dado que la bodega se encuentra distribuida por areas y pasillos el software cuarda esta distribucion asi si los conteos no coinciden mediante una funcion previamente programada se indica en que area y pasillo se ubica el error, de este modo al final se prosigue a identificar y acudir a los lugares para un tercer y ultimo conteo solo del producto indicado de esta manera se determina si fue un error de ingreso de datos o error de conteo. En el caso dado de que el producto tenga un faltante se prosigue a hacer un ajuste de inventario en el cual se realizan cambios de entrada o salida dependiendo si el producto es faltante o sobrante.
 > El ajuste de entrada o salida no representa un perdida notoria en el inventario, teniendo en cuenta que hay productos que merman, que se dañan o se devuelven y en ocasiones no son registrados en la base de datos (error de personal). Todo este proceso es llevado a cabo mediante un ordenador portatil que lleva conectado consigo un lector de codigo de barras y se realiza entre los pasillos que en ocasiones llegan a ser muy reducidos y de dificil acceso para dos personas con un ordenador entre manos y si a eso se le suma que despues de un tiempo es necesario conectar el cargador y hacer uso de extensiones esto llega a ser muy tedioso, ademas de que es necesario que los equipos tengan instalado el software necesario y si algun equipo llegase a fallar de ultima hora esto ocasionaria que el tiempo en que se lleva a cabo el inventario sea aun mas extenso.
-
 ## Justificación del estudio
-> Se propuso traspasar el software a un sitio web almacenado localmente, el cual mediante usos *responsive* permitira el acceso desde cualquier dispositivo, lo cual incluye tambien Smartphones. De esta menera  se accedera mediante el IP del equipo que almacene el software y mediante un cable OTG que permita la conexion con el lector de codigos. Esto facilitara el acceso entre pasillos permitiendo llevar el celular el dispositivo en una mano y el lector en la otra, de esta manera solo serqa necesario una persona y permitiendo que haya mas personal disponible haciendo uso de sus dispositivos cada quien, esto influiria en gran medida en el tiempo y fluides para hacer el inventario.
+> Se propuso traspasar el software a un sitio web almacenado localmente, el cual mediante usos *responsive* permitira el acceso desde cualquier dispositivo, lo cual incluye tambien Smartphones.  Esto facilitara el acceso entre pasillos permitiendo llevar el celular el dispositivo en una mano y el lector en la otra, de esta manera solo sera necesario una persona y permitiendo que haya mas personal disponible haciendo uso de sus dispositivos, esto influiria en gran medida en el tiempo y fluides para hacer el inventario.
 ## Objetivos
 ##### Objetivo especifico 
->-   Facilitar el registro de los productos
->-   Disminuir el personal
->-   Crear una aplicación web para el manejo del inventario en la empresa
->-   Tener un login de acceso  
->-   
+>  * Facilitar el registro de los productos
+>  * Disminuir el personal
+>  * Crear una aplicación web para el manejo del inventario en la empresa
+>  * Tener un login de acceso  
+>  * Acceder mediante el IP del equipo que almacene el software
+>  * Mediante un cable OTG permita la conexion con el lector de codigos.
 ##### Objetivo general
 >Desarrollar una aplicación web para el personal correspondiente, en apoyo al monitoreo y control de los productos. 
 ## Antecedentes
