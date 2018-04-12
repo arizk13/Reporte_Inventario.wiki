@@ -51,7 +51,7 @@ También se le denomina hacer el *inventario a la acción de comprobar que los n
 > * El mantenimiento es debido a que el programa puede tener errores, puede no ser del completo agrado del cliente o puede necesitar, eventualmente acoplarse a los cambios en su entorno. Esto no quiere decir que se rehace el programa, sino que sobre la base del ya existente se realizan algunos cambios.
 ##Marco teorico 
 
-###¿Que es un lenguaje de programacion?
+### ¿Que es un lenguaje de programacion?
 
 Es un lenguaje formal diseñado para realizar procesos que pueden ser llevados a cabo por máquinas como las computadoras.
 
@@ -59,7 +59,7 @@ Pueden usarse para crear programas que controlen el comportamiento físico y ló
 
 Está formado por un conjunto de símbolos y reglas sintácticas y semánticas que definen su estructura y el significado de sus elementos y expresiones. Al proceso por el cual se escribe, se prueba, se depura, se compila (de ser necesario) y se mantiene el código fuente de un programa informático se le llama programación.
 
-###¿Que es un lenguaje de marcado?
+### ¿Que es un lenguaje de marcado?
 
 Un lenguaje de marcado o lenguaje de marcas es una forma de codificar un documento que, junto con el texto, incorpora etiquetas o marcas que contienen información adicional acerca de la estructura del texto o su presentación.
 
@@ -67,12 +67,12 @@ El lenguaje de marcas más extendido es el HTML (HyperText Markup Language, leng
 
 Los lenguajes de marcado suelen confundirse con lenguajes de programación. Sin embargo, no son lo mismo, ya que el lenguaje de marcado no tiene funciones aritméticas o variables, como poseen los lenguajes de programación. Históricamente, el marcado se usaba y se usa en la industria editorial y de la comunicación, así como entre autores, editores e impresores.
 
-###¿Que es una base de datos?
+### ¿Que es una base de datos?
 
 Es un conjunto de datos pertenecientes a un mismo contexto y almacenados sistemáticamente para su posterior uso. En este sentido; una biblioteca puede considerarse una base de datos compuesta en su mayoría por documentos y textos impresos en papel e indexados para su consulta. 
 Actualmente, y debido al desarrollo tecnológico de campos como la informática y la electrónica, la mayoría de las bases de datos están en formato digital, siendo este un componente electrónico, por tanto se ha desarrollado y se ofrece un amplio rango de soluciones al problema del almacenamiento de datos.
 
-###Sistema gestor de base de datos (SGBD)
+### Sistema gestor de base de datos (SGBD)
 
 Es un conjunto de programas que permiten el almacenamiento, modificación y extracción de la información en una base de datos, además de proporcionar herramientas para añadir, borrar, modificar y analizar los datos. Los usuarios pueden acceder a la información usando herramientas específicas de consulta y de generación de informes, o bien mediante aplicaciones al efecto.
 
@@ -80,25 +80,25 @@ Estos sistemas también proporcionan métodos para mantener la integridad de los
 
 Generalmente se accede a los datos mediante lenguajes de consulta, lenguajes de alto nivel que simplifican la tarea de construir las aplicaciones. También simplifican las consultas y la presentación de la información. Un SGBD permite controlar el acceso a los datos, asegurar su integridad, gestionar el acceso concurrente a ellos, recuperar los datos tras un fallo del sistema y hacer copias de seguridad. 
 
-###Servidor local
+### Servidor local
 
 Un servidor local se instala por medio de un programa para permitirnos probar y navegar la página web que vayamos a crear desde nuestro equipo personal. 
 
 Las páginas se acceden siempre mediante una dirección o url, el acceso para navegar en nuestro equipo se conoce como localhost. Éste es un nombre reservado que tienen todas las computadoras, router o dispositivo que disponga de una tarjeta de red ethernet para referirse a sí mismo. El nombre localhost es traducido como la dirección IP 127.0.0.1.
 
-#####Algunos servidores importantes son:
+##### Algunos servidores importantes son:
 
 * Nginx
 * Apache
 * Internet Information Services (IIS)
 * Cherokee
 * Tomcat
-#####Otros servidores, más simples pero más rápidos, son:
+##### Otros servidores, más simples pero más rápidos, son:
 
 * lighttpd
 * thttpd
 
-###Servidor apache
+### Servidor apache
 
 Apache es usado principalmente para enviar páginas web estáticas y dinámicas en la World Wide Web. Muchas aplicaciones web están diseñadas asumiendo como ambiente de implantación a Apache, o que utilizarán características propias de este servidor web.
 
@@ -108,7 +108,7 @@ Este servidor web es redistribuido como parte de varios paquetes propietarios de
 
 Apache es usado para muchas otras tareas donde el contenido necesita ser puesto a disposición en una forma segura y confiable. Un ejemplo es al momento de compartir archivos desde una computadora personal hacia Internet. Un usuario que tiene Apache instalado en su escritorio puede colocar arbitrariamente archivos en la raíz de documentos de Apache, desde donde pueden ser compartidos.
 
-###Visual Basic
+### Visual Basic
 
 Visual Basic (VB) es un lenguaje de programación dirigido por eventos.
 Este lenguaje de programación es un dialecto de BASIC, con importantes agregados. Su primera versión fue presentada en 1991, con la intención de simplificar la programación utilizando un ambiente de desarrollo.
@@ -122,7 +122,7 @@ El propio Visual Basic provee soporte para empaquetado y distribución; es decir
 
 Así como bibliotecas DLL, hay numerosas aplicaciones desarrolladas por terceros que permiten disponer de variadas y múltiples funciones, incluso mejoras para el propio Visual Basic; las hay también para el empaquetado y distribución, y hasta para otorgar mayor funcionalidad al entorno de programación (IDE).
 
-###SQL Sever 2088
+### SQL Sever 2088
 
 Es un sistema de manejo de bases de datos del modelo relacional, desarrollado por la empresa Microsoft.
 
@@ -130,13 +130,13 @@ El lenguaje de desarrollo utilizado (por línea de comandos o mediante la interf
 
 Puede ser configurado para utilizar varias instancias en el mismo servidor físico, la primera instalación lleva generalmente el nombre del servidor, y las siguientes - nombres específicos (con un guion invertido entre el nombre del servidor y el nombre de la instalación).
 
-###HTML
+### HTML
 
 Siglas en inglés de HyperText Markup Language (lenguaje de marcas de hipertexto), hace referencia al lenguaje de marcado para la elaboración de páginas web. Es un estándar que sirve de referencia del software que conecta con la elaboración de páginas web en sus diferentes versiones, define una estructura básica y un código (denominado código HTML) para la definición de contenido de una página web, como texto, imágenes, videos, juegos, entre otros. Es un estándar a cargo del World Wide Web Consortium (W3C) o Consorcio WWW, organización dedicada a la estandarización de casi todas las tecnologías ligadas a la web, sobre todo en lo referente a su escritura e interpretación. Se considera el lenguaje web más importante siendo su invención crucial en la aparición, desarrollo y expansión de la World Wide Web (WWW). Es el estándar que se ha impuesto en la visualización de páginas web y es el que todos los navegadores actuales han adoptado.
 
 El lenguaje HTML basa su filosofía de desarrollo en la diferenciación. Para añadir un elemento externo a la página (imagen, vídeo, script, entre otros.), este no se incrusta directamente en el código de la página, sino que se hace una referencia a la ubicación de dicho elemento mediante texto. De este modo, la página web contiene solamente texto mientras que recae en el navegador web (interpretador del código) la tarea de unir todos los elementos y visualizar la página final. Al ser un estándar, HTML busca ser un lenguaje que permita que cualquier página web escrita en una determinada versión, pueda ser interpretada de la misma forma (estándar) por cualquier navegador web actualizado.
 
-###JavaScript
+### JavaScript
 
 Es un lenguaje de programación interpretado, dialecto del estándar ECMAScript. Se define como orientado a objetos,​ basado en prototipos, imperativo, débilmente tipado y dinámico.
 
