@@ -30,7 +30,7 @@ Así mismo en esta investigación se realiza la propuesta de traspasar el softwa
 >  * Crear una aplicación web multiplataforma (Pc, Móvil, etc.) para el manejo y el control del inventario.
 >  * Disminuir el personal y la hora de hacer una revisión en el inventario, mediante un cable OTG permita la conexión con el lector de códigos en los dispositivos.
 >  * Facilitar el registro de productos.
->  * Tener un Loguin te acceso mediante las IPs de equipos confirmados, para evitar el filtrado de información.
+>  * Tener un Login te acceso mediante las IPs de equipos confirmados, para evitar el filtrado de información.
 ##### Objetivo general
 >Desarrollar una aplicación web para el personal correspondiente, en apoyo al monitoreo y control de los productos. 
 ## Antecedentes
