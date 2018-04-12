@@ -26,13 +26,6 @@ Este trabajo consiste en una investigación de campo, donde se realizarán entre
 > Se propuso traspasar el software a un sitio web almacenado localmente, el cual mediante usos *responsive* permitira el acceso desde cualquier dispositivo, lo cual incluye tambien Smartphones.  Esto facilitara el acceso entre pasillos permitiendo llevar el celular el dispositivo en una mano y el lector en la otra, de esta manera solo sera necesario una persona y permitiendo que haya mas personal disponible haciendo uso de sus dispositivos, esto influiria en gran medida en el tiempo y fluides para hacer el inventario.
 ## Objetivos
 ##### Objetivo especifico 
->  * Facilitar el registro de los productos
->  * Disminuir el personal
->  * Crear una aplicación web para el manejo del inventario en la empresa
->  * Tener un login de acceso  
->  * Acceder mediante el IP del equipo que almacene el software
->  * Mediante un cable OTG permita la conexion con el lector de codigos.
->  * aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 >  * Crear una aplicación web multiplataforma (Pc, Móvil, etc.) para el manejo y el control del inventario.
 >  * Disminuir el personal y la hora de hacer una revisión en el inventario, mediante un cable OTG permita la conexión con el lector de códigos en los dispositivos.
 >  * Facilitar el registro de productos.
