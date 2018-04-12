@@ -60,6 +60,7 @@ También se le denomina hacer el *inventario a la acción de comprobar que los n
 >
 > |Nombre|Cargo|
 > |----------------|----------:|
+> |Aldrin Gonzalez Cancion| ProgetManager|
 > |Kenia Arizbeth Morgan Cruz| Programador  |
 > |Angel Ivan Regules Bautista| Programador |
 > |Felipe de Jesus Flores Ramirez| Administrador de BD |
