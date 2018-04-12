@@ -52,7 +52,7 @@ También se le denomina hacer el *inventario a la acción de comprobar que los n
 ## Recursos materiales y humanos
 > |No |Cargo        |Perfil    |Participación|
 > |---|:------------|:--------:|------------:|
-> |1  |ProgetManager|Manejo y solucion de conflictos|100% durante el proyecto|
+> |1  |Project Manager|Manejo y solucion de conflictos|100% durante el proyecto|
 > |2  |Programador  |Análisis, escritura de código, capacitaciones (si son requeridas)| 100% durante el proyecto|
 > |3  |Analista|Analizar e interpretar los datos de la empresa, Experiencia en la evaluacion de riesgos|100% durante el proyecto|
 > |4  |Diseñador|Manejo de Photoshop, illustrator, in desing|80% durante el proyecto|
@@ -60,7 +60,7 @@ También se le denomina hacer el *inventario a la acción de comprobar que los n
 >
 > |Nombre|Cargo|
 > |----------------|----------:|
-> |Aldrin Gonzalez Cancion| ProgetManager|
+> |Aldrin Gonzalez Cancion| Project Manager|
 > |Kenia Arizbeth Morgan Cruz| Programador  |
 > |Angel Ivan Regules Bautista| Programador |
 > |Felipe de Jesus Flores Ramirez| Administrador de BD |
