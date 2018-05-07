@@ -33,6 +33,15 @@ Así mismo en esta investigación se realiza la propuesta de traspasar el softwa
 >  * Tener un Login te acceso mediante las IPs de equipos confirmados, para evitar el filtrado de información.
 ##### Objetivo general
 >Desarrollar una aplicación web para el personal correspondiente, en apoyo al monitoreo y control de los productos. 
+
+### Caracterizacion del area enel que se participo
+
+#### Organigrama
+
+#### Descripcion del area donde se realizo el proyecto
+
+#### Antecedentes de la problematica
+
 ## Antecedentes
 ##### ¿Qué es un inventario?
 > El concepto de inventario en una empresa *se basa en todos los productos y materias primas que posee la empresa* y que son potenciales para la futura venta y que proporcione beneficios a la organización. **El inventario está formado por todo el stock de la empresa que no se ha vendido**, las materias primas que se poseen que les permiten crear nuevos productos y todos aquellos productos que se encuentran en el proceso de producción de la empresa y próximamente ya estarán disponibles para su venta.
@@ -72,6 +81,21 @@ Está formado por un conjunto de símbolos y reglas sintácticas y semánticas q
 Un entorno de desarrollo integrado1​ o entorno de desarrollo interactivo, en inglés Integrated Development Environment (IDE), es una aplicación informática que proporciona servicios integrales para facilitarle al desarrollador o programador el desarrollo de software.
 
 Normalmente, un IDE consiste de un editor de código fuente, herramientas de construcción automáticas y un depurador. La mayoría de los IDE tienen auto-completado inteligente de código (IntelliSense). Algunos IDE contienen un compilador, un intérprete, o ambos, tales como NetBeans y Eclipse; otros no, tales como SharpDevelop y Lazarus.
+
+#### Tipos de IDE
+
+* NeatBeans
+* Eclipse
+* Visual Estudio
+* SublimeText
+
+#### Visual Estudio Code
+
+Visual Studio Code es un editor de código, cuyas características se asemejan a otros como Geany o el más reciente Brackets de Adobe. Soporta una cantidad considerable de lenguajes, ya sean propios de Microsoft como C#, F# y Visual Basic, o de otros como PHP, Phyton, Perl, SQL, shell scripting en Bash y Java, siendo este último el gran rival de .NET. También soporta Git y programación web con HTML, CSS y JavaScript, entre otros lenguajes.
+
+Visual Studio Code ofrece código destacado en color para los lenguajes soportados. Nos permite fácilmente encontrar principio y fin de nuestros bloques de código. Si trabajamos con tecnologías Web veremos que está integrado Emmet (un conjunto de atajos de código) sin necesidad de agregar ningún plugin. También encontraremos de manera integrada el acceso a GIT , el mapa de navegación de nuestro código y a las opciones de agregar extensiones.
+
+Precisamente buena parte del potencial de esta herramienta llega de la mano de las extensiones. Visual Studio Code tiene un buscador de extensiones que nos ofrecerá en los mismos resultados la posibilidad de instalarlas sin necesidad de salir del programa.
 
 ### ¿Que es un lenguaje de marcado?
 
@@ -122,6 +146,18 @@ Este servidor web es redistribuido como parte de varios paquetes propietarios de
 
 Apache es usado para muchas otras tareas donde el contenido necesita ser puesto a disposición en una forma segura y confiable. Un ejemplo es al momento de compartir archivos desde una computadora personal hacia Internet. Un usuario que tiene Apache instalado en su escritorio puede colocar arbitrariamente archivos en la raíz de documentos de Apache, desde donde pueden ser compartidos.
 
+#### Caracteristicas de Apache
+
+Apache es software libre y el servidor web más popular. Algunos sondeos realizados demuestran que más del 70% de los sitios web en Internet están manejados por Apache, haciéndolo más extensamente usado que todos los otros servidores web juntos.
+
+Apache es un proyecto de la Fundación de Software Apache, con el objetivo de suministrar un servidor seguro, eficiente, y extensible que proporcione servicios HTTP en sincronía con los estándares HTTP actuales.
+
+Apache es un servidor web flexible, rápido y eficiente, continuamente actualizado y adaptado a los nuevos protocolos HTTP.
+
+* Multiplataforma.
+* Modular: Puede ser adaptado a diferentes entornos y necesidades, con los diferentes módulos de apoyo que proporciona, y con la API de programación de módulos, para el desarrollo de módulos específicos.
+* Extensible: gracias a ser modular se han desarrollado diversas extensiones entre las que destaca PHP, un lenguaje de programación del lado del servidor.
+
 ### Visual Basic
 
 Visual Basic (VB) es un lenguaje de programación dirigido por eventos.
@@ -135,6 +171,40 @@ Dentro del mismo Entorno de desarrollo integrado (IDE) de Visual Basic se puede 
 El propio Visual Basic provee soporte para empaquetado y distribución; es decir, permite generar un módulo instalador que contiene al programa ejecutable y las bibliotecas DLL necesarias para su ejecución. Con ese módulo la aplicación desarrollada se distribuye y puede ser instalada en cualquier equipo (que tenga un sistema operativo compatible).
 
 Así como bibliotecas DLL, hay numerosas aplicaciones desarrolladas por terceros que permiten disponer de variadas y múltiples funciones, incluso mejoras para el propio Visual Basic; las hay también para el empaquetado y distribución, y hasta para otorgar mayor funcionalidad al entorno de programación (IDE).
+
+#### Caracteristicas
+
+Integra el diseño e implementación de formularios de Windows.
+* Permite usar con facilidad la plataforma de los sistemas Windows, dado quetiene acceso prácticamente total a la API de Windows, incluidas libreríasactuales.
+* Es uno de los lenguajes de uso más extendido, por lo que resulta fácilencontrar información, documentación y fuentes para los proyectos.
+* Fácilmente extensible mediante librerías DLL y componentes ActiveX deotros lenguajes.
+* Posibilita añadir soporte para ejecución de scripts, VBScript o JScript, en lasaplicaciones mediante Microsoft Script Control.
+* Tiene acceso a la API multimedia de DirectX (versiones 7 y 8). También estádisponible, de forma no oficial, un componente para trabajar con OpenGL.
+* Existe una versión, VBA, integrada en las aplicaciones de Microsoft Office,tanto Windows como Mac, que permite programar macros para extender y automatizar funcionalidades en documentos, hojas de cálculo, bases de datos(Access).
+* Si bien permite desarrollar grandes y complejas aplicaciones, tambiénprovee un entorno adecuado para realizar pequeños prototipos rápidos.
+* Integra el diseño e implementación de formularios de Windows.
+* Permite usar con suma facilidad la plataforma de los sistemas Windows.
+* El código en Visual Basic es fácilmente migrable a otros lenguajes.
+-Acostumbra a los desarrolladores a programar con eficiencia.
+
+#### Desventajas
+
+* Sin soporte de Microsoft desde el 4 de Abril de 2008 (Pero el MSDN es muy completo).
+* No es multiplataforma (Sin embargo se pueden usar emuladores e interpretes para correrlos en otras plataformas).
+* Por defecto permite la programación sin declaración de variables. (que puede ser sencillamente corregida escribiendo la frase Option Explicit en el encabezado de cada formulario, en cuyo caso -será menester declarar todas las variables a utilizar, lo que a la postre genera código más puro).
+* No permite programación a bajo nivel ni incrustrar secciones de código en ASM.
+* Sólo permite el uso de funciones de librerías dinámicas (DLL) stdcall.
+* Algunas funciones están indocumentadas (Sin embargo esto ocurre en muchos lenguajes).
+* Es un lenguaje basado en objetos y no orientado a objetos.
+* No maneja muy bien los apuntadores de memoria.
+* No soporta tratamiento de procesos como parte del lenguaje.
+* No incluye operadores de desplazamiento de bits como parte del lenguaje.
+* No permite el manejo de memoria dinámica, punteros, etc. como parte del lenguaje.
+* No avisa de ciertos errores o advertencias (se puede configurar el compilador para generar ejecutables sin los controladores de desbordamiento de enteros o las comprobaciones de límites en matrices entre otros, dejando así más de la mano del programador la tarea de controlar dichos errores)
+* No tiene instrucciones de preprocesamiento.
+* El tratamiento de mensajes de Windows es básico e indirecto.
+* La gran gama de controles incorporados son, sin embargo en algunos casos, muy generales, lo que lleva a tener que reprogramar nuevos controles para una necesidad concreta de la aplicación. -Esto cambia radicalmente en Visual Basic .NET donde es posible reprogramar y mejorar o reutilizar los controles existentes.
+* Los controles personalizados no mejoran la potencia de la API de Windows, y en determinados casos acudir a ésta será el único modo de conseguir el control personalizado deseado.
 
 ### SQL Sever 2088
 
@@ -150,6 +220,35 @@ Siglas en inglés de HyperText Markup Language (lenguaje de marcas de hipertexto
 
 El lenguaje HTML basa su filosofía de desarrollo en la diferenciación. Para añadir un elemento externo a la página (imagen, vídeo, script, entre otros.), este no se incrusta directamente en el código de la página, sino que se hace una referencia a la ubicación de dicho elemento mediante texto. De este modo, la página web contiene solamente texto mientras que recae en el navegador web (interpretador del código) la tarea de unir todos los elementos y visualizar la página final. Al ser un estándar, HTML busca ser un lenguaje que permita que cualquier página web escrita en una determinada versión, pueda ser interpretada de la misma forma (estándar) por cualquier navegador web actualizado.
 
+### Ventajas
+
+* Sencillo que permite describir hipertexto.
+* Texto presentado de forma estructurada y agradable.
+* No necesita de grandes conocimientos cuando se cuenta con un editor de páginas web o WYSIWYG.
+* Archivos pequeños.
+* Despliegue rápido.
+* Lenguaje de fácil aprendizaje.
+* Admiten todos los exploradores.
+
+### Bootstrap
+
+Bootstrap, es un framework originalmente creado por Twitter, que permite crear interfaces web con CSS y JavaScript, cuya particularidad es la de adaptar la interfaz del sitio web al tamaño del dispositivo en que se visualice. Es decir, el sitio web se adapta automáticamente al tamaño de una PC, una Tablet u otro dispositivo. Esta técnica de diseño y desarrollo se conoce como “responsive design” o diseño adaptativo.
+
+El beneficio de usar responsive design en un sitio web, es principalmente que el sitio web se adapta automáticamente al dispositivo desde donde se acceda. Lo que se usa con más frecuencia, y que a mi opinión personal me gusta más, es el uso de media queries, que es un módulo de CSS3 que permite la representación de contenido para adaptarse a condiciones como la resolución de la pantalla y si trabajás las dimensiones de tu contenido en porcentajes, puedes tener una web muy fluida capaz de adaptarse a casi cualquier tamaño de forma automática.
+
+#### Caracteristicas
+
+* Cuenta con un mantenimiento y actualización realizados por Twitter: Esto no quiere decir que esta herramienta sea perfecta, pero gran parte del trabajo interno ya está llevado a cabo por sus creadores.
+* Ofrece un paquete de elementos web customizables: Con Bootstrap puedes diseñar una web jugando con sus elementos compuestos por diferentes combinaciones de HTML, CSS y Javascript, de manera que las piezas siempre encajan.
+* Utiliza componentes vitales para los desarrolladores: Como HTML5, CSS3, jQuery o GitHub, entre otros.
+* Sus plantillas son de sencilla adaptación responsive: Se desarrolló con la idea de facilitar el proceso de adaptación web a todo tipo de dispositivos.
+* Incluye Grid system: Muy útil para maquetar por columnas.
+* Se integra con librerías JavaScript.
+* Usa Less: Un lenguaje de las hojas de estilo CSS preparado para enriquecer los estilos de la web.
+* Es una herramienta de uso ágil y sencillo: Facilita enormemente el diseño de interfaces y además incluye por defecto una plantilla bastante optimizada.
+* Contiene tutoriales: Este framework facilita mucha documentación para resolver dudas, tanto a principiantes como a desarrolladores expertos.
+* Cada vez ofrece más plugins: Cada vez incluye más características gracias a la aparición de nuevos plugins de terceros.
+
 ### JavaScript
 
 Es un lenguaje de programación interpretado, dialecto del estándar ECMAScript. Se define como orientado a objetos,​ basado en prototipos, imperativo, débilmente tipado y dinámico.
@@ -158,7 +257,19 @@ Se utiliza principalmente en su forma del lado del cliente (client-side), implem
 
 JavaScript se diseñó con una sintaxis similar a C, aunque adopta nombres y convenciones del lenguaje de programación Java. Sin embargo, Java y JavaScript tienen semánticas y propósitos diferentes.
 
-Todos los navegadores modernos interpretan el código JavaScript integrado en las páginas web. Para interactuar con una página web se provee al lenguaje JavaScript de una implementación del Document Object Model (DOM).
+Todos los navegadores modernos interpretan el código JavaScript integrado en las páginas web. Para interactuar con una página web se provee al lenguaje JavaScript de una 
+implementación del Document Object Model (DOM).
+
+#### Caracteristicas
+
+* Es un lenguaje muy sencillo.
+* Es rápido, por lo tanto tiende a ejecutar las funciones inmediatamente.
+* Cuenta con múltiples opciones de efectos visuales.
+* Es soportado por los navegadores más populares y es compatible con los más modernos, incluyendo iPhone, móviles y PS3.
+* Es muy versátil, puesto que es muy útil para desarrollar páginas dinámicas y aplicaciones web.
+* Es una buena solución para poner en práctica la validación de datos en un formulario.
+* Es multiplataforma, puede ser ejecutado de manera híbrida en cualquier sistema operativo móvil.
+* Es el único lenguaje que permite trabajar modo FullStack en cualquier tipo de desarrollo de programación.
 
 ## Recursos materiales y humanos
 > |No |Cargo        |Perfil    |Participación|
